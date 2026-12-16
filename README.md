@@ -1,31 +1,29 @@
-# Phu Quoc Times | Island notes
+# Phu Quoc travel guide by Phu Quoc Times
 
 [English](#where-should-the-driver-meet-you) · [Tiếng Việt](#hẹn-xe-ở-đâu-khi-đi-tàu-và-cáp-treo)
 
+Sailing out of An Thoi and coming back by cable car? Save **two meeting points** before the boat leaves. Your day can start at the harbour and end across town at Anh Duong station.
+
+![Boats in An Thoi harbour, the town along the shore and cable cars above the headland](https://www.phuquoctimes.com/images/library/an-thoi-harbour-panorama-drive.webp)
+
+*An Thoi, southern Phu Quoc. Photo from the Phu Quoc Times collection. Ảnh toàn cảnh An Thới trong bộ sưu tập của Phu Quoc Times.*
+
 ## Where should the driver meet you?
 
-You leave An Thoi by speedboat and come back from Hon Thom by cable car. If your driver saved the morning pickup pin, the car could be waiting at the harbour while you walk out of the station in Sunset Town.
+**Going out by speedboat.** Ask for the boarding point and a separate pin for the return car. Our [island hopping and cable car field guide](guides/cable-car-and-islands.md) follows a day on the water, including where lunch can move and what to take off the boat at Hon Thom.
 
-**Before the boat leaves**, save two pins. Ask the crew where to board and where the return transfer meets you. For a cable car return, ask whether the driver will meet you at **Anh Duong station** or at a separate pickup point. Here’s a message you can send in Vietnamese.
+**Staying for dinner after the cable car.** You may need just one ride home. Use the [Phu Quoc car with driver checklist](guides/phu-quoc-car-with-driver.md) to compare that ride with two transfers or a car that waits. It includes a message you can send in Vietnamese.
 
-> Sáng nay nhóm mình đi canô, chiều về bằng cáp treo. Anh chị đón ở cửa ga Ánh Dương hay ở chỗ khác ạ? Cho mình xin vị trí đón trên bản đồ nhé.
+**Arriving by ferry from Ha Tien or Rach Gia.** If you are still [choosing how to get to Phu Quoc](https://www.phuquoctimes.com/en/travel-information/how-to-get-to-phu-quoc), include the transfer from the pier in your travel time. Once booked, read the arrival port on your ticket. If it says Bai Vong, send your driver the ferry company, departure port and expected arrival time. After collecting your bags, send a photo of the nearest sign. The [Bai Vong pickup message](https://www.phuquoctimes.com/en/getting-around/from-bai-vong-port#bai-vong-pickup-message) also asks for the car’s plate number.
 
-If the trip changes and you come back by boat, send the new landing point before the driver heads out. The [An Thoi pickup guide](https://www.phuquoctimes.com/en/getting-around/from-an-thoi-port) explains how to tell the two meeting places apart.
-
-**Arriving by ferry from the mainland?** If your ticket says Bai Vong, give your driver the ferry company, departure port and expected arrival time. Once you have your bags, send a photo of the nearest sign. The [Bai Vong driver message](https://www.phuquoctimes.com/en/getting-around/from-bai-vong-port#bai-vong-pickup-message) has spaces for the crossing and hotel entrance, and asks for the car’s plate number.
-
-[Plan the rest of your trip with Phu Quoc Times](https://www.phuquoctimes.com/en)
+Still deciding how to spend your days? Use the [Phu Quoc Times travel guide](https://www.phuquoctimes.com/en) to plan around the number of full days you have on the island.
 
 ## Hẹn xe ở đâu khi đi tàu và cáp treo?
 
-Sáng xuống canô ở cảng An Thới, chiều đi cáp treo từ Hòn Thơm về, bạn sẽ ra ở ga Ánh Dương bên Thị trấn Hoàng Hôn. Nếu chỉ nhắn “chiều đón em chỗ cũ”, rất có thể xe lại quay về cảng.
+**Sáng đi ca nô, chiều về bằng cáp treo.** Nếu nhắn “chiều đón em chỗ cũ”, xe có thể quay lại cảng An Thới trong khi bạn đang ở ga Ánh Dương. Xem [lịch đi đảo kết hợp cáp treo Hòn Thơm](vietnamese/tour-dao-cap-treo-hon-thom.md) để biết lúc nào cần mang hết đồ lên bờ và hẹn xe ở đâu.
 
-**Ngay từ lúc lên canô**, bạn hỏi bên tour xem chiều xe đón khách ở cửa ga hay phải đi bộ ra bãi xe. Nếu đặt xe riêng, cứ nhắn tài xế thế này.
+**Muốn ở lại Thị trấn Hoàng Hôn ăn tối.** Nếu tour đã lo xe buổi sáng, có khi bạn chỉ cần đặt một cuốc về khách sạn. Bài [thuê xe có tài xế ở Phú Quốc](vietnamese/thue-xe-co-tai-xe-phu-quoc.md) có mẫu tin nhắn hỏi giá từng lượt và giá thuê xe chờ.
 
-> Chiều em đi cáp treo từ Hòn Thơm về. Từ cửa ga Ánh Dương, em đi lối nào để ra chỗ anh chị đón ạ? Anh chị gửi giúp em vị trí trên bản đồ nhé.
+**Đi tàu từ Hà Tiên hoặc Rạch Giá ra đảo.** Khi [chọn cách đi Phú Quốc](https://www.phuquoctimes.com/vi/thong-tin-du-lich/cach-di-phu-quoc), nhớ tính cả chặng từ cảng về khách sạn. Nếu vé ghi bến đến là Bãi Vòng, bạn gửi tài xế tên hãng tàu, bến đi và giờ dự kiến cập cảng. Lấy đủ hành lý rồi, chụp tấm biển gần chỗ mình đứng để tài xế dễ tìm. Dùng [mẫu tin nhắn hẹn xe ở Bãi Vòng](https://www.phuquoctimes.com/vi/di-chuyen/tu-cang-bai-vong#bai-vong-pickup-message) để hỏi luôn biển số xe.
 
-Nếu đoàn đổi sang về bằng canô, hỏi lại tên bến rồi báo cho tài xế trước khi xe chạy. Xem thêm [cách hẹn xe ở cảng An Thới và ga cáp treo](https://www.phuquoctimes.com/vi/di-chuyen/tu-cang-an-thoi).
-
-**Còn nếu bạn đi tàu từ Hà Tiên hoặc Rạch Giá ra đảo**, hãy xem bến đến ghi trên vé. Tàu cập Bãi Vòng thì gửi tài xế tên hãng, bến đi và giờ dự kiến đến. Lấy đủ hành lý rồi, bạn chụp tấm biển gần chỗ mình đứng gửi cho tài xế để hai bên dễ tìm nhau. Dùng [mẫu tin nhắn hẹn xe ở Bãi Vòng](https://www.phuquoctimes.com/vi/di-chuyen/tu-cang-bai-vong#bai-vong-pickup-message) để hỏi luôn biển số xe.
-
-[Xem cẩm nang du lịch Phú Quốc của Phu Quoc Times](https://www.phuquoctimes.com/vi)
+Còn phân vân nên dành trọn ngày nào để đi đảo? Mở [cẩm nang du lịch Phú Quốc của Phu Quoc Times](https://www.phuquoctimes.com/vi) và chọn số ngày bạn có trên đảo.
