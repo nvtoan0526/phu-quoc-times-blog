@@ -12,6 +12,8 @@ Sailing out of An Thoi and coming back by cable car? Save **two meeting points**
 
 **Still deciding how to arrive?** [Compare a flight with the two mainland ferry routes](guides/how-to-get-to-phu-quoc.md). If you already have a ticket, go straight to [meeting your airport driver](guides/phu-quoc-airport-transfer.md) or [finding the right ferry terminal](guides/phu-quoc-ferry.md).
 
+**Who wants to get in the water?** If only half the group wants to swim, [choose a snorkeling trip that works for everyone](guides/phu-quoc-snorkeling-tour.md). For a day with children, [compare a park day with two island tours](guides/phu-quoc-family-tours.md), including what a family of three would pay on each boat.
+
 **Going out by speedboat.** Ask for the boarding point and a separate pin for the return car. Our [island hopping and cable car field guide](guides/cable-car-and-islands.md) follows a day on the water, including where lunch can move and what to take off the boat at Hon Thom.
 
 **Staying for dinner after the cable car.** You may need just one ride home. Use the [Phu Quoc car with driver checklist](guides/phu-quoc-car-with-driver.md) to compare that ride with two transfers or a car that waits. It includes a message you can send in Vietnamese.
@@ -23,6 +25,8 @@ Still deciding how to spend your days? Use the [Phu Quoc Times travel guide](htt
 ## Hẹn xe ở đâu khi đi tàu và cáp treo?
 
 **Bạn đã có vé chưa?** Nếu còn phân vân, thử [tính thời gian đi máy bay và đi tàu](vietnamese/cach-di-phu-quoc.md) từ nhà đến khách sạn. Có vé rồi thì xem [cách hẹn xe ở sân bay](vietnamese/don-xe-san-bay-phu-quoc.md) hoặc [chọn đúng bến tàu đi Phú Quốc](vietnamese/tau-cao-toc-di-phu-quoc.md).
+
+**Cả nhà có cùng xuống nước không?** Nếu có người chỉ muốn đi cùng cho vui, xem [cách chọn tour lặn ngắm san hô](vietnamese/tour-lan-ngam-san-ho-phu-quoc.md). Nhà có trẻ nhỏ có thể [so một ngày đi công viên với một ngày đi đảo](vietnamese/tour-phu-quoc-cho-gia-dinh.md) và tính thử tiền tour cho hai người lớn và một bé.
 
 **Sáng đi ca nô, chiều về bằng cáp treo.** Nếu nhắn “chiều đón em chỗ cũ”, xe có thể quay lại cảng An Thới trong khi bạn đang ở ga Ánh Dương. Xem [lịch đi đảo kết hợp cáp treo Hòn Thơm](vietnamese/tour-dao-cap-treo-hon-thom.md) để biết lúc nào cần mang hết đồ lên bờ và hẹn xe ở đâu.
 
