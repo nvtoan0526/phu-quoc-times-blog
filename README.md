@@ -16,7 +16,7 @@ Sailing out of An Thoi and coming back by cable car? Save **two meeting points**
 
 **Going out by speedboat.** Ask for the boarding point and a separate pin for the return car. Our [island hopping and cable car field guide](guides/cable-car-and-islands.md) follows a day on the water, including where lunch can move and what to take off the boat at Hon Thom.
 
-**Staying for dinner after the cable car.** You may need just one ride home. Use the [Phu Quoc car with driver checklist](guides/phu-quoc-car-with-driver.md) to compare that ride with two transfers or a car that waits. It includes a message you can send in Vietnamese.
+**Staying for dinner after the cable car?** If your tour covers the morning pickup, you may only need a ride home. If you’re arranging both trips, use the [Phu Quoc car with driver guide](https://www.phuquoctimes.com/en/getting-around/private-transfers) to compare two rides with a car that waits. Our [Vietnamese message templates](guides/phu-quoc-car-with-driver.md) help you ask about waiting time and extra charges.
 
 **Coming from the mainland.** For flights, passenger boats and vehicle ferries, see [how to get to Phu Quoc](https://www.phuquoctimes.com/en/travel-information/how-to-get-to-phu-quoc). If your ticket says Bai Vong, collect your bags and send the driver a photo of the nearest sign. The [Bai Vong pickup message](https://www.phuquoctimes.com/en/getting-around/from-bai-vong-port#bai-vong-pickup-message) also asks for the car’s plate number.
 
